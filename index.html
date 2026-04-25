@@ -8,7 +8,7 @@
 <body>
     <h1>Web Socket Page</h1>
     <script>
-        const ws= new WebSocket(`ws://${location.host}:8802`);
+        const ws= new WebSocket(`wss://${location.host}`);
 
         ws.addEventListener("open",()=>{
             console.log('connection made 2');
